@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+a{
+color: unset;
+text-decoration: unset;
+background-color: unset;
+outline: unset;
+cursor: unset;
+transition: unset;
+-webkit-text-decoration-skip: unset;
+}
+
+@import "tailwindcss";
